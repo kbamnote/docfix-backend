@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+tests/e2e/fixtures/
+tests/e2e/out-*
+tests/e2e/*results.json
+*.dump

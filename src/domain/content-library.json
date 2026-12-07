@@ -1,0 +1,212 @@
+[
+  {
+    "key": "photo-kb-small",
+    "tools": ["resize-image-to-10kb", "resize-image-to-20kb", "resize-image-to-30kb"],
+    "en": ["Choose between 10, 20 and 30 KB", "Make a side-by-side demo with the same photo. Match the limit in the form, then compare each JPG preview before downloading."],
+    "hi": ["10, 20 या 30 KB में से सही सीमा चुनें", "एक ही फ़ोटो तीनों टूल में दिखाएँ। फ़ॉर्म की सीमा से मिलान करें और JPG डाउनलोड करने से पहले हर प्रीव्यू देखें।"],
+    "mr": ["10, 20 आणि 30 KB पैकी योग्य मर्यादा निवडा", "तोच फोटो तिन्ही साधनांत वापरून फरक दाखवा. फॉर्ममधील मर्यादा पाहा आणि JPG डाउनलोड करण्यापूर्वी पूर्वदृश्य तपासा।"]
+  },
+  {
+    "key": "photo-kb-medium",
+    "tools": ["resize-image-to-50kb", "resize-image-to-100kb", "resize-image-to-200kb"],
+    "en": ["Which limit does your form ask for?", "Show how the 50, 100 and 200 KB tools produce different versions of the same image. Read the output size before saving."],
+    "hi": ["फ़ॉर्म में कितनी KB की सीमा है?", "एक ही तस्वीर को 50, 100 और 200 KB के टूल में आज़माएँ। सेव करने से पहले आउटपुट का फ़ाइल आकार पढ़ें।"],
+    "mr": ["फॉर्ममध्ये किती KB ची मर्यादा आहे?", "तोच फोटो 50, 100 आणि 200 KB साठी वापरून तुलना करा. फाइल जतन करण्याआधी तिचा अंतिम आकार तपासा।"]
+  },
+  {
+    "key": "photo-kb-large",
+    "tools": ["resize-image-to-500kb", "resize-image-to-1mb"],
+    "en": ["500 KB or 1 MB for an attachment", "Show where to find the attachment limit. Try the matching tool and check the final JPG size before attaching it."],
+    "hi": ["अटैचमेंट के लिए 500 KB या 1 MB?", "अटैचमेंट की सीमा कहाँ दी है, यह दिखाएँ। उसी सीमा वाला टूल चुनें और फ़ाइल लगाने से पहले JPG का आकार जाँचें।"],
+    "mr": ["जोडपत्रासाठी 500 KB की 1 MB?", "जोडपत्राची मर्यादा कुठे दिली आहे ते दाखवा. त्या मर्यादेचे साधन वापरा आणि फाइल जोडण्यापूर्वी JPG चा आकार तपासा।"]
+  },
+  {
+    "key": "custom-image-limit",
+    "tools": ["image-compressor"],
+    "en": ["Set your own image size limit", "Use 75 KB as an example. Show the original size, enter the target, then compare it with the resulting JPG."],
+    "hi": ["तस्वीर की अपनी KB सीमा तय करें", "उदाहरण के लिए 75 KB लें। मूल आकार दिखाएँ, लक्ष्य डालें और बने हुए JPG के आकार से तुलना करें।"],
+    "mr": ["प्रतिमेसाठी स्वतःची KB मर्यादा ठरवा", "उदाहरण म्हणून 75 KB घ्या. मूळ आकार दाखवा, लक्ष्य भरा आणि तयार झालेल्या JPG च्या आकाराशी तुलना करा।"]
+  },
+  {
+    "key": "jpeg-size-check",
+    "tools": ["jpg-compressor"],
+    "en": ["Make a smaller JPG for an upload", "Select a JPEG, enter the upload limit in KB, and show the size of the saved JPG before handing it off."],
+    "hi": ["अपलोड के लिए छोटा JPG बनाएँ", "JPEG चुनें, अपलोड की KB सीमा डालें और फ़ाइल भेजने से पहले सेव किए गए JPG का आकार दिखाएँ।"],
+    "mr": ["अपलोडसाठी लहान JPG तयार करा", "JPEG निवडा, अपलोडची KB मर्यादा भरा आणि फाइल पाठवण्याआधी जतन केलेल्या JPG चा आकार दाखवा।"]
+  },
+  {
+    "key": "image-width",
+    "tools": ["image-resizer"],
+    "en": ["Change width without stretching the picture", "Keep the ratio locked while you change the width. Show how the height updates, then choose an output format."],
+    "hi": ["तस्वीर को खींचे बिना चौड़ाई बदलें", "अनुपात लॉक रखकर चौड़ाई बदलें। दिखाएँ कि ऊँचाई कैसे बदलती है, फिर आउटपुट फ़ॉर्मैट चुनें।"],
+    "mr": ["प्रतिमा न ताणता रुंदी बदला", "गुणोत्तर लॉक ठेवून रुंदी बदला. उंची कशी बदलते ते दाखवा आणि मग आउटपुटचा प्रकार निवडा।"]
+  },
+  {
+    "key": "png-required",
+    "tools": ["jpg-to-png"],
+    "en": ["When a form asks for a PNG", "Use a sample JPG to show the conversion. Save the PNG and verify the new extension."],
+    "hi": ["फ़ॉर्म में PNG माँगा गया है?", "नमूने के JPG को बदलकर दिखाएँ। PNG सेव करें और नई फ़ाइल का एक्सटेंशन जाँचें।"],
+    "mr": ["फॉर्मसाठी PNG हवा आहे का?", "नमुन्याचा JPG रूपांतरित करून दाखवा. PNG जतन करा आणि नव्या फाइलचे एक्स्टेन्शन तपासा।"]
+  },
+  {
+    "key": "png-quality",
+    "tools": ["png-to-jpg"],
+    "en": ["Compare two JPG quality settings", "Start with a PNG example, convert it at two quality settings, and compare the downloads before using one."],
+    "hi": ["JPG की दो क्वालिटी सेटिंग की तुलना करें", "एक PNG को दो क्वालिटी सेटिंग पर बदलें। इस्तेमाल करने से पहले डाउनलोड की गई दोनों फ़ाइलें देखें।"],
+    "mr": ["JPG च्या दोन गुणवत्ता सेटिंग्जची तुलना करा", "नमुन्याचा PNG दोन गुणवत्ता सेटिंग्जवर बदला. वापरण्यापूर्वी डाउनलोड केलेल्या दोन्ही फाइल्स पाहा।"]
+  },
+  {
+    "key": "webp-format",
+    "tools": ["webp-to-jpg"],
+    "en": ["Turn a WebP into a JPG", "Choose a WebP, set the quality and save the converted JPG. Show both extensions so the format change is clear."],
+    "hi": ["WebP से JPG कैसे बनाएँ", "WebP चुनें, क्वालिटी तय करें और JPG सेव करें। फ़ॉर्मैट का बदलाव समझाने के लिए दोनों एक्सटेंशन दिखाएँ।"],
+    "mr": ["WebP चे JPG मध्ये रूपांतर करा", "WebP निवडा, गुणवत्ता ठरवा आणि JPG जतन करा. फाइलचा प्रकार कसा बदलला हे दोन्ही एक्स्टेन्शन दाखवून समजवा।"]
+  },
+  {
+    "key": "square-crop",
+    "tools": ["image-cropper"],
+    "en": ["Keep the subject in a square crop", "Pick the 1:1 ratio. Use zoom and position to bring the subject into the frame before saving the crop."],
+    "hi": ["चौकोर क्रॉप में विषय को फ़्रेम में रखें", "1:1 अनुपात चुनें। क्रॉप सेव करने से पहले ज़ूम और पोज़िशन से विषय को फ़्रेम में लाएँ।"],
+    "mr": ["चौकोनी क्रॉपमध्ये मुख्य भाग चौकटीत ठेवा", "1:1 गुणोत्तर निवडा. क्रॉप जतन करण्याआधी झूम आणि स्थान बदलून मुख्य भाग चौकटीत आणा।"]
+  },
+  {
+    "key": "dpi-output",
+    "tools": ["image-dpi-converter"],
+    "en": ["Set the DPI for your JPG", "Read the required DPI first. Use 200 or 300 as a demo, then download the JPG with that DPI setting."],
+    "hi": ["JPG के लिए DPI सेट करें", "पहले ज़रूरी DPI पढ़ें। डेमो में 200 या 300 डालें और उसी सेटिंग वाला JPG डाउनलोड करें।"],
+    "mr": ["JPG साठी DPI ठरवा", "आधी आवश्यक DPI पाहा. प्रात्यक्षिकासाठी 200 किंवा 300 वापरा आणि त्या सेटिंगचा JPG डाउनलोड करा।"]
+  },
+  {
+    "key": "photo-mm",
+    "tools": ["photo-size-converter"],
+    "en": ["Enter photo dimensions in millimetres", "Switch the unit to mm, enter width, height and DPI, then show how the cropped output is saved."],
+    "hi": ["फ़ोटो का माप मिलीमीटर में भरें", "इकाई mm चुनें, चौड़ाई, ऊँचाई और DPI भरें, फिर क्रॉप की हुई फ़ोटो सेव करके दिखाएँ।"],
+    "mr": ["फोटोचे माप मिलिमीटरमध्ये भरा", "एकक mm निवडा, रुंदी, उंची आणि DPI भरा, मग क्रॉप केलेला फोटो कसा जतन करायचा ते दाखवा।"]
+  },
+  {
+    "key": "signature-kb",
+    "tools": ["signature-resizer"],
+    "en": ["Prepare a signature JPG for a size limit", "Use a sample signature in dark ink on white paper. Photograph it in good light, enter the maximum KB, and check the download."],
+    "hi": ["सीमा के अनुसार हस्ताक्षर का JPG बनाएँ", "सफ़ेद कागज़ पर गहरे रंग की स्याही से नमूना हस्ताक्षर करें। अच्छी रोशनी में फ़ोटो लें, अधिकतम KB डालें और डाउनलोड जाँचें।"],
+    "mr": ["मर्यादेनुसार स्वाक्षरीची JPG फाइल तयार करा", "पांढऱ्या कागदावर गडद शाईने नमुना स्वाक्षरी करा. चांगल्या प्रकाशात फोटो घ्या, कमाल KB भरा आणि डाउनलोड तपासा।"]
+  },
+  {
+    "key": "jpg-pdf-order",
+    "tools": ["jpg-to-pdf"],
+    "en": ["Put JPG photos in order before making a PDF", "Choose several sample JPGs and reorder them with the arrows. Pick A4 and check the finished PDF page order."],
+    "hi": ["PDF बनाने से पहले JPG का क्रम तय करें", "कुछ नमूना JPG चुनें और तीरों से उनका क्रम बदलें। A4 चुनें और बनी PDF में पन्नों का क्रम जाँचें।"],
+    "mr": ["PDF तयार करण्याआधी JPG फोटोंचा क्रम लावा", "काही नमुना JPG निवडा आणि बाणांनी क्रम बदला. A4 निवडून तयार PDF मधील पानांचा क्रम तपासा।"]
+  },
+  {
+    "key": "png-pdf-screens",
+    "tools": ["png-to-pdf"],
+    "en": ["Turn PNG screenshots into one PDF", "Pick sample PNGs, arrange them in reading order, choose a page size and download the PDF."],
+    "hi": ["PNG स्क्रीनशॉट को एक PDF में रखें", "नमूना PNG चुनें, पढ़ने के क्रम में लगाएँ, पन्ने का आकार चुनें और PDF डाउनलोड करें।"],
+    "mr": ["PNG स्क्रीनशॉटची एक PDF तयार करा", "नमुना PNG निवडा, वाचनाच्या क्रमाने लावा, पानाचा आकार ठरवा आणि PDF डाउनलोड करा।"]
+  },
+  {
+    "key": "merge-pdf-order",
+    "tools": ["merge-pdf"],
+    "en": ["Combine a form and its annexure", "Use two sample PDFs. Move the form above the annexure, merge them and open the result to verify the order."],
+    "hi": ["फ़ॉर्म और उसका संलग्नक एक PDF में जोड़ें", "दो नमूना PDF लें। फ़ॉर्म को संलग्नक से ऊपर रखें, दोनों जोड़ें और आउटपुट खोलकर क्रम जाँचें।"],
+    "mr": ["फॉर्म आणि त्याचे परिशिष्ट एका PDF मध्ये जोडा", "दोन नमुना PDF घ्या. फॉर्म परिशिष्टाच्या आधी ठेवा, दोन्ही जोडा आणि तयार फाइल उघडून क्रम तपासा।"]
+  },
+  {
+    "key": "split-pdf-ranges",
+    "tools": ["split-pdf"],
+    "en": ["Split a PDF into two page ranges", "Use a sample PDF with at least five pages. Enter ranges 1–2 and 3–5, then download each part."],
+    "hi": ["PDF को दो पेज रेंज में बाँटें", "कम से कम पाँच पन्नों वाली नमूना PDF लें। रेंज 1–2 और 3–5 चुनें, फिर दोनों हिस्से डाउनलोड करें।"],
+    "mr": ["PDF दोन पानांच्या गटांत विभागा", "किमान पाच पाने असलेली नमुना PDF घ्या. 1–2 आणि 3–5 या श्रेणी निवडा, मग दोन्ही भाग डाउनलोड करा।"]
+  },
+  {
+    "key": "rotate-one-page",
+    "tools": ["rotate-pdf"],
+    "en": ["Turn one sideways PDF page upright", "Pick the page that needs a turn and choose a rotation angle. Check the download to see that the other pages kept their orientation."],
+    "hi": ["PDF के एक तिरछे पन्ने को सीधा करें", "जिस पन्ने को घुमाना है उसे चुनकर कोण तय करें। डाउनलोड में देखें कि बाकी पन्नों की दिशा वही रही।"],
+    "mr": ["PDF मधील आडवे पान सरळ करा", "फिरवायचे पान आणि कोन निवडा. डाउनलोड उघडून उरलेल्या पानांची दिशा तशीच आहे का ते पाहा।"]
+  },
+  {
+    "key": "extract-pdf-pages",
+    "tools": ["pdf-page-extractor"],
+    "en": ["Save just the PDF pages you need", "Use a sample PDF and enter 1, 3 and 5–7 as the pages to retain. Open the new PDF to check the selection."],
+    "hi": ["PDF से सिर्फ़ ज़रूरी पन्ने निकालें", "नमूना PDF में पन्ने 1, 3 और 5–7 रखने के लिए चुनें। नई PDF खोलकर चयन की जाँच करें।"],
+    "mr": ["PDF मधून फक्त आवश्यक पाने काढा", "नमुना PDF मधून 1, 3 आणि 5–7 ही पाने ठेवण्यासाठी निवडा. नवी PDF उघडून निवड तपासा।"]
+  },
+  {
+    "key": "remove-blank-page",
+    "tools": ["pdf-page-remover"],
+    "en": ["Remove a blank page from your PDF", "Find the blank page number, enter it in the remover and check the new PDF before sharing."],
+    "hi": ["PDF से खाली पन्ना हटाएँ", "खाली पन्ने का नंबर देखें, उसे टूल में डालें और भेजने से पहले नई PDF जाँचें।"],
+    "mr": ["PDF मधील रिकामे पान काढा", "रिकाम्या पानाचा क्रमांक शोधून साधनात भरा. शेअर करण्याआधी नवी PDF तपासा।"]
+  },
+  {
+    "key": "reorder-pdf-cover",
+    "tools": ["pdf-page-reordering"],
+    "en": ["Move the cover page to the front", "In a three-page sample with the cover at the end, enter 3, 1, 2 as the new order and open the download."],
+    "hi": ["कवर पेज को PDF की शुरुआत में लाएँ", "तीन पन्नों के नमूने में कवर आख़िर में रखें। नया क्रम 3, 1, 2 डालें और डाउनलोड खोलकर देखें।"],
+    "mr": ["मुखपृष्ठ PDF च्या सुरुवातीला आणा", "तीन पानांच्या नमुन्यात मुखपृष्ठ शेवटी ठेवा. नवा क्रम 3, 1, 2 भरा आणि डाउनलोड उघडून पाहा।"]
+  },
+  {
+    "key": "pdf-draft-mark",
+    "tools": ["add-watermark-to-pdf"],
+    "en": ["Label a draft PDF with a watermark", "Enter a short draft label on a sample PDF and adjust the opacity so the document remains readable."],
+    "hi": ["ड्राफ्ट PDF पर वॉटरमार्क लगाएँ", "नमूना PDF पर छोटा ड्राफ्ट लेबल लिखें। वॉटरमार्क की अपारदर्शिता ऐसी रखें कि दस्तावेज़ पढ़ा जा सके।"],
+    "mr": ["PDF मसुद्यावर वॉटरमार्क लावा", "नमुना PDF वर मसुद्याची छोटी खूण लिहा. दस्तऐवज वाचता येईल इतपत वॉटरमार्कची अपारदर्शकता ठेवा।"]
+  },
+  {
+    "key": "passport-photo-frame",
+    "tools": ["passport-size-photo-maker"],
+    "en": ["Frame a photo to the dimensions you need", "Enter the required millimetres, then centre your head and shoulders with the zoom and position controls. Check the instructions for the intended application."],
+    "hi": ["ज़रूरी माप में पासपोर्ट फ़ोटो फ़्रेम करें", "ज़रूरी माप मिलीमीटर में भरें। ज़ूम और पोज़िशन से सिर और कंधे बीच में रखें। जिस आवेदन के लिए फ़ोटो है, उसके निर्देश जाँचें।"],
+    "mr": ["आवश्यक मापानुसार पासपोर्ट फोटो चौकटीत बसवा", "आवश्यक माप मिलिमीटरमध्ये भरा. झूम आणि स्थान बदलून डोके व खांदे मध्यभागी ठेवा. संबंधित अर्जाच्या सूचना तपासा।"]
+  },
+  {
+    "key": "actual-size-print",
+    "tools": ["passport-photo-print-layout"],
+    "en": ["Print a sheet of passport photo copies", "Start with a cropped photo, set the size in mm and pick the sheet. Download the PDF and choose 100% scale at print time."],
+    "hi": ["पासपोर्ट फ़ोटो की कई प्रतियाँ एक शीट पर छापें", "क्रॉप की हुई फ़ोटो लें, mm में माप और शीट चुनें। PDF डाउनलोड करें और प्रिंट करते समय 100% स्केल रखें।"],
+    "mr": ["पासपोर्ट फोटोच्या प्रती एका शीटवर छापा", "क्रॉप केलेला फोटो घ्या, mm मध्ये माप भरा आणि शीट निवडा. PDF डाउनलोड करा आणि छपाईचा स्केल 100% ठेवा।"]
+  },
+  {
+    "key": "a4-photo-spacing",
+    "tools": ["a4-photo-print-layout-maker"],
+    "en": ["Set gaps and margins on an A4 photo sheet", "Choose a sample photo, enter the size of each copy and adjust the gap and margin. Inspect the A4 PDF before printing."],
+    "hi": ["A4 फ़ोटो शीट में गैप और मार्जिन तय करें", "नमूना फ़ोटो चुनें, हर कॉपी का माप भरें और गैप व मार्जिन सेट करें। प्रिंट से पहले A4 PDF देखें।"],
+    "mr": ["A4 फोटो शीटवरील अंतर आणि समास ठरवा", "नमुना फोटो निवडा, प्रत्येक प्रतीचे माप भरा आणि प्रतींमधील अंतर व समास ठरवा. छपाईपूर्वी A4 PDF पाहा।"]
+  },
+  {
+    "key": "exam-photo-notice",
+    "tools": ["government-exam-photo-resizer"],
+    "en": ["Read the exam notice before resizing your photo", "Show where the notice lists pixels, KB and any DPI requirement. Enter those values and compare them with the output before uploading."],
+    "hi": ["परीक्षा की फ़ोटो का माप बदलने से पहले सूचना पढ़ें", "सूचना में पिक्सेल, KB और अगर दिया हो तो DPI ढूँढें। वही मान डालें और अपलोड से पहले आउटपुट से मिलाएँ।"],
+    "mr": ["परीक्षेचा फोटो बदलण्याआधी जाहिरात वाचा", "जाहिरातीत पिक्सेल, KB आणि दिला असल्यास DPI शोधा. तीच मूल्ये भरा आणि अपलोडपूर्वी तयार फोटोशी जुळतात का पाहा।"]
+  },
+  {
+    "key": "exam-signature-notice",
+    "tools": ["government-exam-signature-resizer"],
+    "en": ["Check signature dimensions against the exam notice", "Photograph a sample signature in good light. Enter the notice’s width, height and KB range, then compare the result."],
+    "hi": ["परीक्षा की सूचना से हस्ताक्षर का माप मिलाएँ", "अच्छी रोशनी में नमूना हस्ताक्षर की फ़ोटो लें। सूचना वाली चौड़ाई, ऊँचाई और KB रेंज भरें, फिर आउटपुट से मिलाएँ।"],
+    "mr": ["परीक्षेच्या जाहिरातीशी स्वाक्षरीचे माप जुळवा", "चांगल्या प्रकाशात नमुना स्वाक्षरीचा फोटो घ्या. जाहिरातीतील रुंदी, उंची व KB मर्यादा भरा आणि निकालाशी तुलना करा।"]
+  },
+  {
+    "key": "instagram-framing",
+    "tools": ["instagram-image-resizer"],
+    "en": ["Frame the same photo as a post and a story", "Choose Square and Story in turn. Reposition the subject for each layout and save both versions for comparison."],
+    "hi": ["एक ही फ़ोटो को पोस्ट और स्टोरी के लिए फ़्रेम करें", "बारी-बारी Square और Story चुनें। दोनों में विषय की जगह ठीक करें और तुलना के लिए दोनों फ़ाइलें सेव करें।"],
+    "mr": ["तोच फोटो पोस्ट आणि स्टोरीसाठी वेगवेगळा बसवा", "Square आणि Story हे पर्याय एकामागून एक निवडा. दोन्ही रचनांत मुख्य भाग योग्य ठिकाणी ठेवून तुलना करण्यासाठी फाइल्स जतन करा।"]
+  },
+  {
+    "key": "facebook-framing",
+    "tools": ["facebook-image-resizer"],
+    "en": ["Frame your image in a Facebook preset", "Choose a Facebook format, adjust zoom and position, then check what remains in the frame before downloading."],
+    "hi": ["Facebook प्रीसेट में तस्वीर फ़्रेम करें", "Facebook का फ़ॉर्मैट चुनें, ज़ूम और पोज़िशन बदलें और डाउनलोड से पहले देखें कि फ़्रेम में क्या बचा है।"],
+    "mr": ["Facebook प्रीसेटमध्ये फोटो चौकटीत बसवा", "Facebook चा प्रकार निवडा, झूम व स्थान बदला आणि डाउनलोडपूर्वी चौकटीत कोणता भाग राहतो ते तपासा।"]
+  },
+  {
+    "key": "youtube-frame",
+    "tools": ["youtube-thumbnail-resizer"],
+    "en": ["Frame a 1280 × 720 YouTube thumbnail", "Start with a sample image. Zoom and position it so the main subject is visible, then download the 1280 × 720 JPG."],
+    "hi": ["YouTube के लिए 1280 × 720 का थंबनेल फ़्रेम करें", "नमूना तस्वीर लें। ज़ूम और पोज़िशन से मुख्य विषय को साफ़ दिखाएँ, फिर 1280 × 720 वाला JPG डाउनलोड करें।"],
+    "mr": ["YouTube साठी 1280 × 720 थंबनेल बसवा", "नमुना प्रतिमा निवडा. मुख्य भाग दिसेल असा झूम व स्थान ठरवा, मग 1280 × 720 चा JPG डाउनलोड करा।"]
+  }
+]

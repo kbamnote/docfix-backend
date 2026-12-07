@@ -1,0 +1,11 @@
+# YouTube publishing
+
+Configure an authorised channel in **Admin → Overview → Automation mode → YouTube destination**. Set the OAuth client ID and secret on the API server. Use a Google OAuth refresh token for the same project and channel with `youtube.upload` and `youtube.readonly`. DocFix encrypts the refresh token with the existing server encryption key. Credential entry is manual and the integration verifies channel ownership with Google before sending any video. [Google OAuth](https://developers.google.com/identity/protocols/oauth2/web-server) · [YouTube channel lookup](https://developers.google.com/youtube/data/reference/rest/v3/channels/list)
+
+Set `YOUTUBE_UPLOAD_DIRECTORY` to an absolute server-controlled directory for internal marketing assets. Stage the approved MP4 there, using a simple filename such as `merge-demo.mp4`. DocFix accepts files up to 32 MiB and shows their SHA-256 digest before confirmation. It checks that digest again and sends only the bytes that passed. Keep customer documents and personal files outside this directory.
+
+Approve the YouTube content version in Content Studio, then check the staged video. Choose the visibility and make the required audience declaration. The confirmation binds those choices to the version, exact file and configured channel. The route requires YouTube publishing permission, step-up when enabled, and Semi-automatic or Advanced mode. The upload uses the approved title, body and hashtags and the Education category. [YouTube upload reference](https://developers.google.com/youtube/data/reference/rest/v3/videos/insert)
+
+DocFix uses the YouTube resumable endpoint with one bounded file transfer. Temporary failures before the transfer allow up to three explicitly confirmed attempts. An ambiguous file transfer must be reconciled in YouTube Studio. The integration records the returned video ID and actual visibility where reported. Google can restrict uploads from unverified API projects to private. [YouTube resumable upload protocol](https://developers.google.com/youtube/data/guides/using_resumable_upload_protocol)
+
+Migration 017 adds a destination table and delivery history. Before rollback, disconnect the integration and preserve delivery records. The local demo has no live YouTube credentials.

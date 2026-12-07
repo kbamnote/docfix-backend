@@ -1,0 +1,574 @@
+{
+  "generated_from": "apps/web/src/lib/tools (status = live)",
+  "live": [
+    {
+      "slug": "resize-image-to-10kb",
+      "name": "Resize Image to 10KB",
+      "category": "image-tools",
+      "description": "Reduce any JPG, PNG or WebP photo to under 10KB in seconds. Free, no sign-up, and your image never leaves your device. Works on mobile.",
+      "steps": [
+        "Tap \"Choose image\" and pick a JPG, PNG or WebP photo.",
+        "We search for the best quality and size that fits under 10KB.",
+        "Check the preview and final file size.",
+        "Tap Download to save the resized JPG."
+      ]
+    },
+    {
+      "slug": "resize-image-to-20kb",
+      "name": "Resize Image to 20KB",
+      "category": "image-tools",
+      "description": "Reduce any JPG, PNG or WebP photo to under 20KB in seconds. Free, no sign-up, and your image never leaves your device. Works on mobile.",
+      "steps": [
+        "Tap \"Choose image\" and pick a JPG, PNG or WebP photo.",
+        "We search for the best quality and size that fits under 20KB.",
+        "Check the preview and final file size.",
+        "Tap Download to save the resized JPG."
+      ]
+    },
+    {
+      "slug": "resize-image-to-30kb",
+      "name": "Resize Image to 30KB",
+      "category": "image-tools",
+      "description": "Reduce any JPG, PNG or WebP photo to under 30KB in seconds. Free, no sign-up, and your image never leaves your device. Works on mobile.",
+      "steps": [
+        "Tap \"Choose image\" and pick a JPG, PNG or WebP photo.",
+        "We search for the best quality and size that fits under 30KB.",
+        "Check the preview and final file size.",
+        "Tap Download to save the resized JPG."
+      ]
+    },
+    {
+      "slug": "resize-image-to-50kb",
+      "name": "Resize Image to 50KB",
+      "category": "image-tools",
+      "description": "Reduce any JPG, PNG or WebP photo to under 50KB in seconds. Free, no sign-up, and your image never leaves your device. Works on mobile.",
+      "steps": [
+        "Tap \"Choose image\" and pick a JPG, PNG or WebP photo.",
+        "We search for the best quality and size that fits under 50KB.",
+        "Check the preview and final file size.",
+        "Tap Download to save the resized JPG."
+      ]
+    },
+    {
+      "slug": "resize-image-to-100kb",
+      "name": "Resize Image to 100KB",
+      "category": "image-tools",
+      "description": "Reduce any JPG, PNG or WebP photo to under 100KB in seconds. Free, no sign-up, and your image never leaves your device. Works on mobile.",
+      "steps": [
+        "Tap \"Choose image\" and pick a JPG, PNG or WebP photo.",
+        "We search for the best quality and size that fits under 100KB.",
+        "Check the preview and final file size.",
+        "Tap Download to save the resized JPG."
+      ]
+    },
+    {
+      "slug": "resize-image-to-200kb",
+      "name": "Resize Image to 200KB",
+      "category": "image-tools",
+      "description": "Reduce any JPG, PNG or WebP photo to under 200KB in seconds. Free, no sign-up, and your image never leaves your device. Works on mobile.",
+      "steps": [
+        "Tap \"Choose image\" and pick a JPG, PNG or WebP photo.",
+        "We search for the best quality and size that fits under 200KB.",
+        "Check the preview and final file size.",
+        "Tap Download to save the resized JPG."
+      ]
+    },
+    {
+      "slug": "resize-image-to-500kb",
+      "name": "Resize Image to 500KB",
+      "category": "image-tools",
+      "description": "Reduce any JPG, PNG or WebP photo to under 500KB in seconds. Free, no sign-up, and your image never leaves your device. Works on mobile.",
+      "steps": [
+        "Tap \"Choose image\" and pick a JPG, PNG or WebP photo.",
+        "We search for the best quality and size that fits under 500KB.",
+        "Check the preview and final file size.",
+        "Tap Download to save the resized JPG."
+      ]
+    },
+    {
+      "slug": "resize-image-to-1mb",
+      "name": "Resize Image to 1MB",
+      "category": "image-tools",
+      "description": "Reduce any JPG, PNG or WebP photo to under 1MB in seconds. Free, no sign-up, and your image never leaves your device. Works on mobile.",
+      "steps": [
+        "Tap \"Choose image\" and pick a JPG, PNG or WebP photo.",
+        "We search for the best quality and size that fits under 1MB.",
+        "Check the preview and final file size.",
+        "Tap Download to save the resized JPG."
+      ]
+    },
+    {
+      "slug": "image-compressor",
+      "name": "Image Compressor",
+      "category": "image-tools",
+      "description": "Compress JPG, PNG and WebP images to any size you choose by typing a target in KB, such as 75 KB. Free, private, and no watermark.",
+      "steps": [
+        "Choose an image.",
+        "Enter the maximum size in KB (for example 75).",
+        "Compress and compare the before and after sizes.",
+        "Download the compressed JPG."
+      ]
+    },
+    {
+      "slug": "jpg-compressor",
+      "name": "JPG Compressor",
+      "category": "image-tools",
+      "description": "Make JPG and JPEG photos smaller without visible quality loss. Pick a target size in KB. Runs privately in your browser, free.",
+      "steps": [
+        "Choose a JPG or JPEG file.",
+        "Set your target size in KB.",
+        "Compress.",
+        "Download the smaller JPG."
+      ]
+    },
+    {
+      "slug": "image-resizer",
+      "name": "Image Resizer",
+      "category": "image-tools",
+      "description": "Resize an image to exact pixel width and height, or keep the aspect ratio. Save as JPG, PNG or WebP. Free and private online tool.",
+      "steps": [
+        "Choose an image.",
+        "Enter a new width or height. The other side updates automatically when the ratio is locked.",
+        "Pick the output format.",
+        "Download."
+      ]
+    },
+    {
+      "slug": "jpg-to-png",
+      "name": "JPG to PNG",
+      "category": "image-tools",
+      "description": "Convert JPG or JPEG images to PNG format instantly. No quality loss from re-compression, no sign-up, and files stay on your device.",
+      "steps": [
+        "Choose a JPG file.",
+        "Conversion happens instantly in your browser.",
+        "Download the PNG."
+      ]
+    },
+    {
+      "slug": "png-to-jpg",
+      "name": "PNG to JPG",
+      "category": "image-tools",
+      "description": "Convert PNG images to JPG to cut file size for uploads and sharing. Transparent areas turn white. Free, fast and private online.",
+      "steps": [
+        "Choose a PNG file.",
+        "Pick a quality level.",
+        "Download the JPG."
+      ]
+    },
+    {
+      "slug": "webp-to-jpg",
+      "name": "WebP to JPG",
+      "category": "image-tools",
+      "description": "Convert WebP images saved from websites into JPG files that open everywhere and upload to any form. Free and private, in your browser.",
+      "steps": [
+        "Choose a WebP file.",
+        "Pick a quality level.",
+        "Download the JPG."
+      ]
+    },
+    {
+      "slug": "image-cropper",
+      "name": "Image Cropper",
+      "category": "image-tools",
+      "description": "Crop images to square, 4:3, 16:9, passport or custom shapes with zoom and position controls. Free online cropper, private and fast.",
+      "steps": [
+        "Choose an image.",
+        "Pick a ratio such as 1:1 or 3:4.",
+        "Use the zoom and position sliders to frame it.",
+        "Download the cropped image."
+      ]
+    },
+    {
+      "slug": "image-dpi-converter",
+      "name": "Image DPI Converter",
+      "category": "image-tools",
+      "description": "Set the DPI of a JPG photo to 72, 200, 300 or any value without changing its pixels. Useful for exam forms and printing. Free and private.",
+      "steps": [
+        "Choose an image.",
+        "Enter the DPI you need, for example 200 or 300.",
+        "Download the JPG with the new DPI."
+      ]
+    },
+    {
+      "slug": "photo-size-converter",
+      "name": "Photo Size Converter",
+      "category": "image-tools",
+      "description": "Resize a photo to a printed size in centimetres, millimetres or inches at the DPI you need. Ideal for forms that give sizes in cm. Free.",
+      "steps": [
+        "Choose a photo.",
+        "Enter width and height and choose cm, mm or inch.",
+        "Enter the DPI (300 for printing).",
+        "Download the resized, cropped photo."
+      ]
+    },
+    {
+      "slug": "signature-resizer",
+      "name": "Signature Resizer",
+      "category": "image-tools",
+      "description": "Resize a photographed or scanned signature to the KB limit your form needs, on a clean white background. Free, private and fast.",
+      "steps": [
+        "Sign on white paper with a dark pen and take a photo in good light.",
+        "Choose the photo and set the maximum KB.",
+        "Download the signature as JPG."
+      ]
+    },
+    {
+      "slug": "jpg-to-pdf",
+      "name": "JPG to PDF",
+      "category": "pdf-tools",
+      "description": "Turn one or many JPG photos into a single PDF, one image per A4 page. Reorder pages before saving. Free, private, no watermark.",
+      "steps": [
+        "Choose one or more JPG photos.",
+        "Use the arrows to put them in order.",
+        "Pick A4, Letter or \"fit to image\" page size.",
+        "Download your PDF."
+      ]
+    },
+    {
+      "slug": "png-to-pdf",
+      "name": "PNG to PDF",
+      "category": "pdf-tools",
+      "description": "Convert PNG screenshots and images into a PDF document, one per page, keeping full sharpness. Free online converter that runs privately.",
+      "steps": [
+        "Choose PNG files.",
+        "Arrange the order.",
+        "Pick a page size.",
+        "Download the PDF."
+      ]
+    },
+    {
+      "slug": "merge-pdf",
+      "name": "Merge PDF",
+      "category": "pdf-tools",
+      "description": "Combine two or more PDF files into one document in the order you choose. Free and private — files are merged in your browser.",
+      "steps": [
+        "Choose two or more PDFs.",
+        "Put them in order with the arrows.",
+        "Tap Merge.",
+        "Download the combined PDF."
+      ]
+    },
+    {
+      "slug": "split-pdf",
+      "name": "Split PDF",
+      "category": "pdf-tools",
+      "description": "Split a PDF into separate files: every page on its own, or custom ranges like 1-3 and 4-6. Free, fast, and private in your browser.",
+      "steps": [
+        "Choose a PDF.",
+        "Choose \"every page\" or enter ranges like 1-2; 3-5.",
+        "Tap Split.",
+        "Download each part."
+      ]
+    },
+    {
+      "slug": "rotate-pdf",
+      "name": "Rotate PDF",
+      "category": "pdf-tools",
+      "description": "Rotate all pages or selected pages of a PDF by 90°, 180° or 270° and save the change permanently. Free, quick and private.",
+      "steps": [
+        "Choose a PDF.",
+        "Pick the rotation angle.",
+        "Optionally enter which pages to rotate.",
+        "Download the fixed PDF."
+      ]
+    },
+    {
+      "slug": "pdf-page-extractor",
+      "name": "PDF Page Extractor",
+      "category": "pdf-tools",
+      "description": "Pick the pages you need, such as 1, 3 and 5-7, and save them as a new PDF. The original file is untouched. Free and private.",
+      "steps": [
+        "Choose a PDF.",
+        "Enter the pages to keep, for example \"1, 3, 5-7\".",
+        "Download the new PDF."
+      ]
+    },
+    {
+      "slug": "pdf-page-remover",
+      "name": "PDF Page Remover",
+      "category": "pdf-tools",
+      "description": "Remove blank, duplicate or unwanted pages from a PDF and download a clean copy. Free online tool, processed privately in your browser.",
+      "steps": [
+        "Choose a PDF.",
+        "Enter the pages to delete, for example \"2, 4-5\".",
+        "Download the cleaned PDF."
+      ]
+    },
+    {
+      "slug": "pdf-page-reordering",
+      "name": "Reorder PDF Pages",
+      "category": "pdf-tools",
+      "description": "Change the order of pages in a PDF by typing the new sequence, like 3,1,2. Fix scans that came out of order. Free and private.",
+      "steps": [
+        "Choose a PDF. We show how many pages it has.",
+        "Type the new order, for example \"3, 1, 2, 4-6\".",
+        "Download the reordered PDF."
+      ]
+    },
+    {
+      "slug": "add-watermark-to-pdf",
+      "name": "Add Watermark to PDF",
+      "category": "pdf-tools",
+      "description": "Stamp a diagonal text watermark such as \"COPY\" or \"For KYC only\" on every page of a PDF. Choose the opacity. Free and private.",
+      "steps": [
+        "Choose a PDF.",
+        "Type your watermark text.",
+        "Pick the opacity.",
+        "Download the watermarked PDF."
+      ]
+    },
+    {
+      "slug": "passport-size-photo-maker",
+      "name": "Passport Size Photo Maker",
+      "category": "passport-photo",
+      "description": "Crop your photo to an exact passport size in mm, frame it with zoom controls, and download a digital copy or a printable sheet. Free and private.",
+      "steps": [
+        "Stand in front of a plain, light-coloured wall in good light, facing the camera.",
+        "Choose the photo and enter the size you need in mm (for example 35 × 45).",
+        "Zoom and move the frame so your head and shoulders are centred.",
+        "Download the photo, or open Print Layout for multiple copies."
+      ]
+    },
+    {
+      "slug": "passport-photo-print-layout",
+      "name": "Passport Photo Print Layout",
+      "category": "passport-photo",
+      "description": "Place multiple passport photos on a 4×6 inch, 5×7 inch or A4 sheet with cut guides, as a print-ready PDF. Print at any photo shop.",
+      "steps": [
+        "Choose your already-cropped passport photo.",
+        "Enter the photo size in mm and pick a sheet size.",
+        "Choose how many copies.",
+        "Download the print-ready PDF and print it at 100% scale."
+      ]
+    },
+    {
+      "slug": "a4-photo-print-layout-maker",
+      "name": "A4 Photo Print Layout Maker",
+      "category": "passport-photo",
+      "description": "Arrange copies of any photo in a grid on an A4 page with even gaps and cut guides, then download a print-ready PDF. Free and private.",
+      "steps": [
+        "Choose a photo.",
+        "Enter the size of each copy in mm.",
+        "Set the gap and margin.",
+        "Download the A4 PDF."
+      ]
+    },
+    {
+      "slug": "government-exam-photo-resizer",
+      "name": "Government Exam Photo Resizer",
+      "category": "government-exam-tools",
+      "description": "Fit your photo to the exact width, height, KB range and DPI from your exam notification. For online application forms. Free and private.",
+      "steps": [
+        "Find the photo size rules in your official notification (pixels, KB range, sometimes DPI).",
+        "Choose your photo and enter those values.",
+        "Check the result: width, height, file size and DPI are shown.",
+        "Download and upload it to the application form."
+      ]
+    },
+    {
+      "slug": "government-exam-signature-resizer",
+      "name": "Government Exam Signature Resizer",
+      "category": "government-exam-tools",
+      "description": "Resize your signature to the pixel size and KB range your exam notification specifies, on a clean white background. Free and private.",
+      "steps": [
+        "Photograph your signature in good light.",
+        "Enter the width, height and KB range from the notification.",
+        "Check the result values.",
+        "Download and upload."
+      ]
+    },
+    {
+      "slug": "instagram-image-resizer",
+      "name": "Instagram Image Resizer",
+      "category": "social-tools",
+      "description": "Crop photos to Instagram square, portrait 4:5 or story 9:16 sizes at full resolution, with zoom and position controls. Free and private.",
+      "steps": [
+        "Choose a photo.",
+        "Pick Square, Portrait or Story.",
+        "Frame it with zoom and position.",
+        "Download and post."
+      ]
+    },
+    {
+      "slug": "facebook-image-resizer",
+      "name": "Facebook Image Resizer",
+      "category": "social-tools",
+      "description": "Resize images for Facebook posts, link previews, page covers and stories. Crop and frame each one precisely. Free online tool.",
+      "steps": [
+        "Choose an image.",
+        "Pick the Facebook format.",
+        "Frame it with zoom and position.",
+        "Download."
+      ]
+    },
+    {
+      "slug": "youtube-thumbnail-resizer",
+      "name": "YouTube Thumbnail Resizer",
+      "category": "social-tools",
+      "description": "Crop any image to a 1280 × 720 YouTube thumbnail and keep it under the 2 MB upload limit automatically. Free, fast and private.",
+      "steps": [
+        "Choose an image.",
+        "Frame the shot with zoom and position.",
+        "Download the 1280 × 720 JPG."
+      ]
+    }
+  ],
+  "planned": [
+    {
+      "slug": "png-compressor",
+      "name": "PNG Compressor"
+    },
+    {
+      "slug": "heic-to-jpg",
+      "name": "HEIC to JPG"
+    },
+    {
+      "slug": "background-remover",
+      "name": "Background Remover"
+    },
+    {
+      "slug": "transparent-png-maker",
+      "name": "Transparent PNG Maker"
+    },
+    {
+      "slug": "image-enhancer",
+      "name": "Image Enhancer"
+    },
+    {
+      "slug": "image-to-text",
+      "name": "Image to Text Converter"
+    },
+    {
+      "slug": "pdf-to-jpg",
+      "name": "PDF to JPG"
+    },
+    {
+      "slug": "pdf-to-png",
+      "name": "PDF to PNG"
+    },
+    {
+      "slug": "pdf-compressor",
+      "name": "PDF Compressor"
+    },
+    {
+      "slug": "compress-pdf-to-100kb",
+      "name": "Compress PDF to 100KB"
+    },
+    {
+      "slug": "compress-pdf-to-200kb",
+      "name": "Compress PDF to 200KB"
+    },
+    {
+      "slug": "compress-pdf-to-500kb",
+      "name": "Compress PDF to 500KB"
+    },
+    {
+      "slug": "compress-pdf-to-1mb",
+      "name": "Compress PDF to 1MB"
+    },
+    {
+      "slug": "pdf-to-word",
+      "name": "PDF to Word"
+    },
+    {
+      "slug": "word-to-pdf",
+      "name": "Word to PDF"
+    },
+    {
+      "slug": "excel-to-pdf",
+      "name": "Excel to PDF"
+    },
+    {
+      "slug": "powerpoint-to-pdf",
+      "name": "PowerPoint to PDF"
+    },
+    {
+      "slug": "pdf-to-text",
+      "name": "PDF to Text"
+    },
+    {
+      "slug": "add-signature-to-pdf",
+      "name": "Add Signature to PDF"
+    },
+    {
+      "slug": "password-protect-pdf",
+      "name": "Password Protect PDF"
+    },
+    {
+      "slug": "indian-passport-photo-maker",
+      "name": "Indian Passport Photo Maker"
+    },
+    {
+      "slug": "us-visa-photo-maker",
+      "name": "US Visa Photo Maker"
+    },
+    {
+      "slug": "uk-visa-photo-maker",
+      "name": "UK Visa Photo Maker"
+    },
+    {
+      "slug": "schengen-visa-photo-maker",
+      "name": "Schengen Visa Photo Maker"
+    },
+    {
+      "slug": "ssc-photo-resizer",
+      "name": "SSC Photo Resizer"
+    },
+    {
+      "slug": "upsc-photo-resizer",
+      "name": "UPSC Photo Resizer"
+    },
+    {
+      "slug": "railway-exam-photo-resizer",
+      "name": "Railway Exam Photo Resizer"
+    },
+    {
+      "slug": "ibps-photo-resizer",
+      "name": "IBPS Photo Resizer"
+    },
+    {
+      "slug": "mpsc-photo-resizer",
+      "name": "MPSC Photo Resizer"
+    },
+    {
+      "slug": "neet-photo-resizer",
+      "name": "NEET Photo Resizer"
+    },
+    {
+      "slug": "jee-photo-resizer",
+      "name": "JEE Photo Resizer"
+    },
+    {
+      "slug": "police-recruitment-photo-resizer",
+      "name": "Police Recruitment Photo Resizer"
+    },
+    {
+      "slug": "free-resume-maker",
+      "name": "Free Resume Maker"
+    },
+    {
+      "slug": "cover-letter-generator",
+      "name": "Cover Letter Generator"
+    },
+    {
+      "slug": "professional-cv-maker",
+      "name": "Professional CV Maker"
+    },
+    {
+      "slug": "product-background-remover",
+      "name": "Product Background Remover"
+    },
+    {
+      "slug": "e-commerce-image-resizer",
+      "name": "E-commerce Image Resizer"
+    },
+    {
+      "slug": "business-card-scanner",
+      "name": "Business Card Scanner"
+    },
+    {
+      "slug": "receipt-scanner",
+      "name": "Receipt Scanner"
+    }
+  ]
+}
